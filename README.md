@@ -8,6 +8,7 @@ Scored work from [DataDriven](https://datadriven.io/u/cpt-voidrunner), committed
 
 | Problem | Domain | Difficulty | Solved |
 |---|---|---|---|
+| [The Middle Ground](./practice/python/the-middle-ground) | Python | Hard | 2026-12-02 |
 | [The Wide View](./practice/python/the-wide-view) | Python | Medium | 2026-12-02 |
 | [The Lazy Stream](./practice/python/the-lazy-stream) | Python | Easy | 2026-12-02 |
 | [The Water Collector](./practice/python/the-water-collector) | Python | Medium | 2026-12-01 |
