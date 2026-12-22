@@ -8,6 +8,7 @@ Scored work from [DataDriven](https://datadriven.io/u/cpt-voidrunner), committed
 
 | Problem | Domain | Difficulty | Solved |
 |---|---|---|---|
+| [The Onion Layer](./practice/python/the-onion-layer) | Python | Hard | 2026-12-04 |
 | [The Fast Climber](./practice/python/the-fast-climber) | Python | Hard | 2026-12-03 |
 | [The Bronze Medalist](./practice/python/the-bronze-medalist) | Python | Easy | 2026-12-02 |
 | [The Yahtzee Engine](./practice/python/the-yahtzee-engine) | Python | Medium | 2026-12-02 |
