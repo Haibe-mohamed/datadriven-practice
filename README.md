@@ -8,6 +8,7 @@ Scored work from [DataDriven](https://datadriven.io/u/cpt-voidrunner), committed
 
 | Problem | Domain | Difficulty | Solved |
 |---|---|---|---|
+| [The Log Pulse](./practice/python/the-log-pulse) | Python | Hard | 2026-12-08 |
 | [The Weight of the Book](./practice/python/the-weight-of-the-book) | Python | Easy | 2026-12-08 |
 | [The Horizon Scanner](./practice/python/the-horizon-scanner) | Python | Hard | 2026-12-07 |
 | [The Spin Doctor](./practice/python/the-spin-doctor) | Python | Hard | 2026-12-06 |
