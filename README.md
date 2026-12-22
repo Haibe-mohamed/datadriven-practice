@@ -8,6 +8,7 @@ Scored work from [DataDriven](https://datadriven.io/u/cpt-voidrunner), committed
 
 | Problem | Domain | Difficulty | Solved |
 |---|---|---|---|
+| [Execution Timer Wrapper](./practice/python/execution-timer-wrapper) | Python | Hard | 2026-12-01 |
 | [The Tree Measurer](./practice/python/the-tree-measurer) | Python | Medium | 2026-11-30 |
 | [Group Average](./practice/python/group-average) | Python | Easy | 2026-11-27 |
 | [The Infection Spread](./practice/python/the-infection-spread) | Python | Hard | 2026-11-26 |
