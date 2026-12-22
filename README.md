@@ -1,2 +1,17 @@
-# datadriven-practice
-Scored data engineering practice from datadriven.io
+# cpt-voidrunner's data engineering practice
+
+Scored work from [DataDriven](https://datadriven.io/u/cpt-voidrunner), committed here as it is scored. Each folder holds the work exactly as submitted and the report it earned.
+
+<!-- datadriven:index:start -->
+
+## Practice
+
+| Problem | Domain | Difficulty | Solved |
+|---|---|---|---|
+| [All Told](./practice/python/all-told) | Python | Easy | 2026-11-05 |
+
+<!-- datadriven:index:end -->
+
+---
+
+Synced by [DataDriven](https://datadriven.io). Solve a problem there and it lands here.
