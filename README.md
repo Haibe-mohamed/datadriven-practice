@@ -8,6 +8,7 @@ Scored work from [DataDriven](https://datadriven.io/u/cpt-voidrunner), committed
 
 | Problem | Domain | Difficulty | Solved |
 |---|---|---|---|
+| [The Missing Number](./practice/python/the-missing-number) | Python | Hard | 2026-11-18 |
 | [The Address Surgeon](./practice/python/the-address-surgeon) | Python | Hard | 2026-11-14 |
 | [The Word Flipper](./practice/python/the-word-flipper) | Python | Easy | 2026-11-12 |
 | [Selling Where Nobody Lives](./practice/sql/selling-where-nobody-lives) | SQL | Medium | 2026-11-12 |
