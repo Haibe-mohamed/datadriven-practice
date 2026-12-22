@@ -8,6 +8,7 @@ Scored work from [DataDriven](https://datadriven.io/u/cpt-voidrunner), committed
 
 | Problem | Domain | Difficulty | Solved |
 |---|---|---|---|
+| [Schema Checker](./practice/python/schema-checker) | Python | Easy | 2026-12-20 |
 | [The Odd Extractor](./practice/python/the-odd-extractor) | Python | Easy | 2026-12-16 |
 | [The Deep Unpacker](./practice/python/the-deep-unpacker) | Python | Easy | 2026-12-15 |
 | [The Mirror Test](./practice/python/the-mirror-test) | Python | Medium | 2026-12-13 |
