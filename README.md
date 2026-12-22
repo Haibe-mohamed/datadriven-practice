@@ -8,6 +8,7 @@ Scored work from [DataDriven](https://datadriven.io/u/cpt-voidrunner), committed
 
 | Problem | Domain | Difficulty | Solved |
 |---|---|---|---|
+| [The Lazy Stream](./practice/python/the-lazy-stream) | Python | Easy | 2026-12-02 |
 | [The Water Collector](./practice/python/the-water-collector) | Python | Medium | 2026-12-01 |
 | [Corner to Corner](./practice/python/corner-to-corner) | Python | Easy | 2026-12-01 |
 | [Execution Timer Wrapper](./practice/python/execution-timer-wrapper) | Python | Hard | 2026-12-01 |
