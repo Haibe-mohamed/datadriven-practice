@@ -8,6 +8,7 @@ Scored work from [DataDriven](https://datadriven.io/u/cpt-voidrunner), committed
 
 | Problem | Domain | Difficulty | Solved |
 |---|---|---|---|
+| [Caesar Shift Check](./practice/python/caesar-shift-check) | Python | Hard | 2026-11-20 |
 | [Faces in the Crowd](./practice/python/faces-in-the-crowd) | Python | Medium | 2026-11-18 |
 | [The Missing Number](./practice/python/the-missing-number) | Python | Hard | 2026-11-18 |
 | [The Address Surgeon](./practice/python/the-address-surgeon) | Python | Hard | 2026-11-14 |
