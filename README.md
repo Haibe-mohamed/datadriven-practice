@@ -8,6 +8,7 @@ Scored work from [DataDriven](https://datadriven.io/u/cpt-voidrunner), committed
 
 | Problem | Domain | Difficulty | Solved |
 |---|---|---|---|
+| [Where They Part](./practice/python/where-they-part) | Python | Medium | 2026-12-06 |
 | [The Timezone Trap](./practice/python/the-timezone-trap) | Python | Medium | 2026-12-06 |
 | [Downstream](./practice/python/downstream) | Python | Hard | 2026-12-06 |
 | [The Resume Sifter](./practice/python/the-resume-sifter) | Python | Easy | 2026-12-05 |
