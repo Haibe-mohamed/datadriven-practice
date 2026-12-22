@@ -8,6 +8,7 @@ Scored work from [DataDriven](https://datadriven.io/u/cpt-voidrunner), committed
 
 | Problem | Domain | Difficulty | Solved |
 |---|---|---|---|
+| [The Bronze Medalist](./practice/python/the-bronze-medalist) | Python | Easy | 2026-12-02 |
 | [The Yahtzee Engine](./practice/python/the-yahtzee-engine) | Python | Medium | 2026-12-02 |
 | [The Middle Ground](./practice/python/the-middle-ground) | Python | Hard | 2026-12-02 |
 | [The Wide View](./practice/python/the-wide-view) | Python | Medium | 2026-12-02 |
