@@ -8,6 +8,7 @@ Scored work from [DataDriven](https://datadriven.io/u/cpt-voidrunner), committed
 
 | Problem | Domain | Difficulty | Solved |
 |---|---|---|---|
+| [Downstream](./practice/python/downstream) | Python | Hard | 2026-12-06 |
 | [The Resume Sifter](./practice/python/the-resume-sifter) | Python | Easy | 2026-12-05 |
 | [Against the Current](./practice/python/against-the-current) | Python | Hard | 2026-12-05 |
 | [The Onion Layer](./practice/python/the-onion-layer) | Python | Hard | 2026-12-04 |
