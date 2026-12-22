@@ -8,6 +8,7 @@ Scored work from [DataDriven](https://datadriven.io/u/cpt-voidrunner), committed
 
 | Problem | Domain | Difficulty | Solved |
 |---|---|---|---|
+| [Product Name Letter Replace](./practice/sql/product-name-letter-replace) | SQL | Easy | 2026-12-13 |
 | [Tokens With Non-Read Scope Prefix](./practice/sql/tokens-with-non-read-scope-prefix) | SQL | Easy | 2026-12-13 |
 | [The Mirror Words](./practice/python/the-mirror-words) | Python | Medium | 2026-12-11 |
 | [The Quiet Drift](./practice/python/the-quiet-drift) | Python | Hard | 2026-12-11 |
