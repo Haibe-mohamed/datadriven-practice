@@ -8,6 +8,7 @@ Scored work from [DataDriven](https://datadriven.io/u/cpt-voidrunner), committed
 
 | Problem | Domain | Difficulty | Solved |
 |---|---|---|---|
+| [The Mirror Words](./practice/python/the-mirror-words) | Python | Medium | 2026-12-11 |
 | [The Quiet Drift](./practice/python/the-quiet-drift) | Python | Hard | 2026-12-11 |
 | [The Never-Ending Sequence](./practice/python/the-never-ending-sequence) | Python | Easy | 2026-12-11 |
 | [Moving Day](./practice/python/moving-day) | Python | Hard | 2026-12-10 |
