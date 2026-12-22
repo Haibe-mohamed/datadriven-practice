@@ -8,6 +8,7 @@ Scored work from [DataDriven](https://datadriven.io/u/cpt-voidrunner), committed
 
 | Problem | Domain | Difficulty | Solved |
 |---|---|---|---|
+| [Moving Day](./practice/python/moving-day) | Python | Hard | 2026-12-10 |
 | [The Ones That Count](./practice/python/the-ones-that-count) | Python | Easy | 2026-12-10 |
 | [The Repeat Offenders](./practice/python/the-repeat-offenders) | Python | Easy | 2026-12-09 |
 | [The Numbered Chair](./practice/python/the-numbered-chair) | Python | Medium | 2026-12-09 |
