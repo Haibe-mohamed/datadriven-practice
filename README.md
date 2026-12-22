@@ -8,6 +8,7 @@ Scored work from [DataDriven](https://datadriven.io/u/cpt-voidrunner), committed
 
 | Problem | Domain | Difficulty | Solved |
 |---|---|---|---|
+| [The Horizon Scanner](./practice/python/the-horizon-scanner) | Python | Hard | 2026-12-07 |
 | [The Spin Doctor](./practice/python/the-spin-doctor) | Python | Hard | 2026-12-06 |
 | [Even Filter](./practice/python/even-filter) | Python | Easy | 2026-12-06 |
 | [The Dependency Resolver](./practice/python/the-dependency-resolver) | Python | Hard | 2026-12-06 |
