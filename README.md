@@ -8,6 +8,7 @@ Scored work from [DataDriven](https://datadriven.io/u/cpt-voidrunner), committed
 
 | Problem | Domain | Difficulty | Solved |
 |---|---|---|---|
+| [The Never-Ending Sequence](./practice/python/the-never-ending-sequence) | Python | Easy | 2026-12-11 |
 | [Moving Day](./practice/python/moving-day) | Python | Hard | 2026-12-10 |
 | [The Ones That Count](./practice/python/the-ones-that-count) | Python | Easy | 2026-12-10 |
 | [The Repeat Offenders](./practice/python/the-repeat-offenders) | Python | Easy | 2026-12-09 |
