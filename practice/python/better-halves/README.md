@@ -1,8 +1,8 @@
-# No One Left Behind
+# Better Halves
 
-*Every record stays; fill the gaps where a match exists.*
+*Even the bachelors got wedding albums*
 
-[Python · Hard · on DataDriven](https://datadriven.io/problems/no_one_left_behind)
+[Python · Hard · on DataDriven](https://datadriven.io/problems/better_halves)
 
 ## How it went
 

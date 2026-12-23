@@ -58,7 +58,7 @@ Scored work from [DataDriven](https://datadriven.io/u/cpt-voidrunner), committed
 | [Highs and Lows](./practice/python/highs-and-lows) | Python | Easy | 2026-11-27 |
 | [The Infection Spread](./practice/python/the-infection-spread) | Python | Hard | 2026-11-26 |
 | [Opposite Ends](./practice/python/opposite-ends) | Python | Easy | 2026-11-25 |
-| [No One Left Behind](./practice/python/no-one-left-behind) | Python | Hard | 2026-11-23 |
+| [Better Halves](./practice/python/better-halves) | Python | Hard | 2026-11-23 |
 | [Second Opinion](./practice/python/second-opinion) | Python | Medium | 2026-11-23 |
 | [Letters from Rome](./practice/python/letters-from-rome) | Python | Hard | 2026-11-20 |
 | [Faces in the Crowd](./practice/python/faces-in-the-crowd) | Python | Medium | 2026-11-18 |
