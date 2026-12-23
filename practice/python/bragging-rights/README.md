@@ -1,8 +1,8 @@
-# The Ranked Dict
+# Bragging Rights
 
-*Values deserve order too.*
+*These scores will end friendships*
 
-[Python · Easy · on DataDriven](https://datadriven.io/problems/the_ranked_dict)
+[Python · Easy · on DataDriven](https://datadriven.io/problems/bragging_rights)
 
 ## How it went
 
