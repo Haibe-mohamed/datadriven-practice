@@ -1,8 +1,8 @@
-# The Tail End
+# Runt of the Pile
 
-*Push, pop, peek. The basics that break people.*
+*They named the smallest without digging*
 
-[Python · Medium · on DataDriven](https://datadriven.io/problems/the_tail_end)
+[Python · Medium · on DataDriven](https://datadriven.io/problems/runt_of_the_pile)
 
 ## How it went
 

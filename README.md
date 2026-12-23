@@ -14,7 +14,7 @@ Scored work from [DataDriven](https://datadriven.io/u/cpt-voidrunner), committed
 | [The Level Inspector](./practice/python/the-level-inspector) | Python | Hard | 2026-12-22 |
 | [The Merge](./practice/python/the-merge) | Python | Easy | 2026-12-22 |
 | [In Plain View](./practice/sql/in-plain-view) | SQL | Easy | 2026-12-22 |
-| [The Tail End](./practice/python/the-tail-end) | Python | Medium | 2026-12-21 |
+| [Runt of the Pile](./practice/python/runt-of-the-pile) | Python | Medium | 2026-12-21 |
 | [Before the Echo](./practice/python/before-the-echo) | Python | Hard | 2026-12-21 |
 | [Refused Entry](./practice/python/refused-entry) | Python | Easy | 2026-12-20 |
 | [Getting Even](./practice/python/getting-even) | Python | Easy | 2026-12-16 |
