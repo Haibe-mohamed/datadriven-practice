@@ -59,7 +59,7 @@ Scored work from [DataDriven](https://datadriven.io/u/cpt-voidrunner), committed
 | [The Infection Spread](./practice/python/the-infection-spread) | Python | Hard | 2026-11-26 |
 | [Opposite Ends](./practice/python/opposite-ends) | Python | Easy | 2026-11-25 |
 | [No One Left Behind](./practice/python/no-one-left-behind) | Python | Hard | 2026-11-23 |
-| [The Tag Analyst](./practice/python/the-tag-analyst) | Python | Medium | 2026-11-23 |
+| [Second Opinion](./practice/python/second-opinion) | Python | Medium | 2026-11-23 |
 | [Caesar Shift Check](./practice/python/caesar-shift-check) | Python | Hard | 2026-11-20 |
 | [Faces in the Crowd](./practice/python/faces-in-the-crowd) | Python | Medium | 2026-11-18 |
 | [The Missing Number](./practice/python/the-missing-number) | Python | Hard | 2026-11-18 |
