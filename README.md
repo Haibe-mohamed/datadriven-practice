@@ -48,7 +48,7 @@ Scored work from [DataDriven](https://datadriven.io/u/cpt-voidrunner), committed
 | [The Onion Layer](./practice/python/the-onion-layer) | Python | Hard | 2026-12-04 |
 | [The Fast Climber](./practice/python/the-fast-climber) | Python | Hard | 2026-12-03 |
 | [The Bronze Medalist](./practice/python/the-bronze-medalist) | Python | Easy | 2026-12-02 |
-| [The Yahtzee Engine](./practice/python/the-yahtzee-engine) | Python | Medium | 2026-12-02 |
+| [One Good Roll](./practice/python/one-good-roll) | Python | Medium | 2026-12-02 |
 | [The Middle Ground](./practice/python/the-middle-ground) | Python | Hard | 2026-12-02 |
 | [The Wide View](./practice/python/the-wide-view) | Python | Medium | 2026-12-02 |
 | [Boxes Within Boxes](./practice/python/boxes-within-boxes) | Python | Easy | 2026-12-02 |

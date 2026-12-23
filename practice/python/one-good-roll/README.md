@@ -1,8 +1,8 @@
-# The Yahtzee Engine
+# One Good Roll
 
-*Five dice. 6 faces. Score it.*
+*Five dice face 13 judges*
 
-[Python · Medium · on DataDriven](https://datadriven.io/problems/the_yahtzee_engine)
+[Python · Medium · on DataDriven](https://datadriven.io/problems/one_good_roll)
 
 ## How it went
 
