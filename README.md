@@ -20,7 +20,7 @@ Scored work from [DataDriven](https://datadriven.io/u/cpt-voidrunner), committed
 | [The Waiting Game](./practice/python/the-waiting-game) | Python | Easy | 2026-12-16 |
 | [The Deep Unpacker](./practice/python/the-deep-unpacker) | Python | Easy | 2026-12-15 |
 | [The Mirror Test](./practice/python/the-mirror-test) | Python | Medium | 2026-12-13 |
-| [Product Name Letter Replace](./practice/sql/product-name-letter-replace) | SQL | Easy | 2026-12-13 |
+| [One Last Look](./practice/sql/one-last-look) | SQL | Easy | 2026-12-13 |
 | [Look But Don't Touch](./practice/sql/look-but-don-t-touch) | SQL | Easy | 2026-12-13 |
 | [The Mirror Words](./practice/python/the-mirror-words) | Python | Medium | 2026-12-11 |
 | [The Quiet Drift](./practice/python/the-quiet-drift) | Python | Hard | 2026-12-11 |
