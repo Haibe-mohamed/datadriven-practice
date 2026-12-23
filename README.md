@@ -9,7 +9,7 @@ Scored work from [DataDriven](https://datadriven.io/u/cpt-voidrunner), committed
 | Problem | Domain | Difficulty | Solved |
 |---|---|---|---|
 | [The Ranked Dict](./practice/python/the-ranked-dict) | Python | Easy | 2026-12-22 |
-| [Greeting Formatter Class](./practice/python/greeting-formatter-class) | Python | Medium | 2026-12-22 |
+| [Small Ones First](./practice/python/small-ones-first) | Python | Medium | 2026-12-22 |
 | [The Level Inspector](./practice/python/the-level-inspector) | Python | Hard | 2026-12-22 |
 | [The Merge](./practice/python/the-merge) | Python | Easy | 2026-12-22 |
 | [In Plain View](./practice/sql/in-plain-view) | SQL | Easy | 2026-12-22 |
