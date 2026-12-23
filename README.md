@@ -53,7 +53,7 @@ Scored work from [DataDriven](https://datadriven.io/u/cpt-voidrunner), committed
 | [Boxes Within Boxes](./practice/python/boxes-within-boxes) | Python | Easy | 2026-12-02 |
 | [The Water Collector](./practice/python/the-water-collector) | Python | Medium | 2026-12-01 |
 | [Corner to Corner](./practice/python/corner-to-corner) | Python | Easy | 2026-12-01 |
-| [Execution Timer Wrapper](./practice/python/execution-timer-wrapper) | Python | Hard | 2026-12-01 |
+| [On the Clock](./practice/python/on-the-clock) | Python | Hard | 2026-12-01 |
 | [Reasonable Doubt](./practice/python/reasonable-doubt) | Python | Medium | 2026-11-30 |
 | [Group Average](./practice/python/group-average) | Python | Easy | 2026-11-27 |
 | [The Infection Spread](./practice/python/the-infection-spread) | Python | Hard | 2026-11-26 |
