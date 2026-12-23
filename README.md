@@ -55,7 +55,7 @@ Scored work from [DataDriven](https://datadriven.io/u/cpt-voidrunner), committed
 | [Corner to Corner](./practice/python/corner-to-corner) | Python | Easy | 2026-12-01 |
 | [On the Clock](./practice/python/on-the-clock) | Python | Hard | 2026-12-01 |
 | [Reasonable Doubt](./practice/python/reasonable-doubt) | Python | Medium | 2026-11-30 |
-| [Group Average](./practice/python/group-average) | Python | Easy | 2026-11-27 |
+| [Highs and Lows](./practice/python/highs-and-lows) | Python | Easy | 2026-11-27 |
 | [The Infection Spread](./practice/python/the-infection-spread) | Python | Hard | 2026-11-26 |
 | [Opposite Ends](./practice/python/opposite-ends) | Python | Easy | 2026-11-25 |
 | [No One Left Behind](./practice/python/no-one-left-behind) | Python | Hard | 2026-11-23 |
