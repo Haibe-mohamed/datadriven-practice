@@ -1,8 +1,8 @@
-# Downstream
+# Pass It On
 
-*Nothing runs until what it needs has run.*
+*It was different before I helped*
 
-[Python · Hard · on DataDriven](https://datadriven.io/problems/downstream)
+[Python · Hard · on DataDriven](https://datadriven.io/problems/pass_it_on)
 
 ## How it went
 
