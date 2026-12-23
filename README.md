@@ -12,7 +12,7 @@ Scored work from [DataDriven](https://datadriven.io/u/cpt-voidrunner), committed
 | [Greeting Formatter Class](./practice/python/greeting-formatter-class) | Python | Medium | 2026-12-22 |
 | [The Level Inspector](./practice/python/the-level-inspector) | Python | Hard | 2026-12-22 |
 | [The Merge](./practice/python/the-merge) | Python | Easy | 2026-12-22 |
-| [Views by Content Type](./practice/sql/views-by-content-type) | SQL | Easy | 2026-12-22 |
+| [In Plain View](./practice/sql/in-plain-view) | SQL | Easy | 2026-12-22 |
 | [The Tail End](./practice/python/the-tail-end) | Python | Medium | 2026-12-21 |
 | [Before the Echo](./practice/python/before-the-echo) | Python | Hard | 2026-12-21 |
 | [Schema Checker](./practice/python/schema-checker) | Python | Easy | 2026-12-20 |
