@@ -16,7 +16,7 @@ Scored work from [DataDriven](https://datadriven.io/u/cpt-voidrunner), committed
 | [The Tail End](./practice/python/the-tail-end) | Python | Medium | 2026-12-21 |
 | [Before the Echo](./practice/python/before-the-echo) | Python | Hard | 2026-12-21 |
 | [Schema Checker](./practice/python/schema-checker) | Python | Easy | 2026-12-20 |
-| [The Odd Extractor](./practice/python/the-odd-extractor) | Python | Easy | 2026-12-16 |
+| [Getting Even](./practice/python/getting-even) | Python | Easy | 2026-12-16 |
 | [The Waiting Game](./practice/python/the-waiting-game) | Python | Easy | 2026-12-16 |
 | [The Deep Unpacker](./practice/python/the-deep-unpacker) | Python | Easy | 2026-12-15 |
 | [The Mirror Test](./practice/python/the-mirror-test) | Python | Medium | 2026-12-13 |
