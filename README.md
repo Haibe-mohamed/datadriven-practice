@@ -35,7 +35,7 @@ Scored work from [DataDriven](https://datadriven.io/u/cpt-voidrunner), committed
 | [The Horizon Scanner](./practice/python/the-horizon-scanner) | Python | Hard | 2026-12-07 |
 | [The Last Few](./practice/python/the-last-few) | Python | Easy | 2026-12-07 |
 | [The Spin Doctor](./practice/python/the-spin-doctor) | Python | Hard | 2026-12-06 |
-| [Even Filter](./practice/python/even-filter) | Python | Easy | 2026-12-06 |
+| [Half the Work](./practice/python/half-the-work) | Python | Easy | 2026-12-06 |
 | [After You](./practice/python/after-you) | Python | Hard | 2026-12-06 |
 | [The Shape They All Share](./practice/python/the-shape-they-all-share) | Python | Hard | 2026-12-06 |
 | [Shortest Unique Metric Tag](./practice/python/shortest-unique-metric-tag) | Python | Hard | 2026-12-06 |
