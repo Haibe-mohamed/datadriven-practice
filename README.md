@@ -42,7 +42,7 @@ Scored work from [DataDriven](https://datadriven.io/u/cpt-voidrunner), committed
 | [Where They Part](./practice/python/where-they-part) | Python | Medium | 2026-12-06 |
 | [The Timezone Trap](./practice/python/the-timezone-trap) | Python | Medium | 2026-12-06 |
 | [Downstream](./practice/python/downstream) | Python | Hard | 2026-12-06 |
-| [The Resume Sifter](./practice/python/the-resume-sifter) | Python | Easy | 2026-12-05 |
+| [No Record of You](./practice/python/no-record-of-you) | Python | Easy | 2026-12-05 |
 | [Against the Current](./practice/python/against-the-current) | Python | Hard | 2026-12-05 |
 | [The Onion Layer](./practice/python/the-onion-layer) | Python | Hard | 2026-12-04 |
 | [The Fast Climber](./practice/python/the-fast-climber) | Python | Hard | 2026-12-03 |
