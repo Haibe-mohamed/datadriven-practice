@@ -50,7 +50,7 @@ Scored work from [DataDriven](https://datadriven.io/u/cpt-voidrunner), committed
 | [The Yahtzee Engine](./practice/python/the-yahtzee-engine) | Python | Medium | 2026-12-02 |
 | [The Middle Ground](./practice/python/the-middle-ground) | Python | Hard | 2026-12-02 |
 | [The Wide View](./practice/python/the-wide-view) | Python | Medium | 2026-12-02 |
-| [The Lazy Stream](./practice/python/the-lazy-stream) | Python | Easy | 2026-12-02 |
+| [Boxes Within Boxes](./practice/python/boxes-within-boxes) | Python | Easy | 2026-12-02 |
 | [The Water Collector](./practice/python/the-water-collector) | Python | Medium | 2026-12-01 |
 | [Corner to Corner](./practice/python/corner-to-corner) | Python | Easy | 2026-12-01 |
 | [Execution Timer Wrapper](./practice/python/execution-timer-wrapper) | Python | Hard | 2026-12-01 |
