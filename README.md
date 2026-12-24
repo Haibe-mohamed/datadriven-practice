@@ -63,7 +63,7 @@ Scored work from [DataDriven](https://datadriven.io/u/cpt-voidrunner), committed
 | [Second Opinion](./practice/python/second-opinion) | Python | Medium | 2026-11-23 |
 | [Letters from Rome](./practice/python/letters-from-rome) | Python | Hard | 2026-11-20 |
 | [Faces in the Crowd](./practice/python/faces-in-the-crowd) | Python | Medium | 2026-11-18 |
-| [The Missing Number](./practice/python/the-missing-number) | Python | Hard | 2026-11-18 |
+| [Notably Absent](./practice/python/notably-absent) | Python | Hard | 2026-11-18 |
 | [The Address Surgeon](./practice/python/the-address-surgeon) | Python | Hard | 2026-11-14 |
 | [The Last Word](./practice/python/the-last-word) | Python | Easy | 2026-11-12 |
 | [Selling Where Nobody Lives](./practice/sql/selling-where-nobody-lives) | SQL | Medium | 2026-11-12 |
