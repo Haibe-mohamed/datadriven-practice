@@ -41,7 +41,7 @@ Scored work from [DataDriven](https://datadriven.io/u/cpt-voidrunner), committed
 | [The Shape They All Share](./practice/python/the-shape-they-all-share) | Python | Hard | 2026-12-06 |
 | [Shortest Unique Metric Tag](./practice/python/shortest-unique-metric-tag) | Python | Hard | 2026-12-06 |
 | [Where They Part](./practice/python/where-they-part) | Python | Medium | 2026-12-06 |
-| [The Timezone Trap](./practice/python/the-timezone-trap) | Python | Medium | 2026-12-06 |
+| [Midnight Somewhere Else](./practice/python/midnight-somewhere-else) | Python | Medium | 2026-12-06 |
 | [Pass It On](./practice/python/pass-it-on) | Python | Hard | 2026-12-06 |
 | [No Record of You](./practice/python/no-record-of-you) | Python | Easy | 2026-12-05 |
 | [Against the Current](./practice/python/against-the-current) | Python | Hard | 2026-12-05 |

@@ -1,8 +1,8 @@
-# The Timezone Trap
+# Midnight Somewhere Else
 
-*Trip data and timezones. They're not the same thing.*
+*Our ride home ended next month*
 
-[Python · Medium · on DataDriven](https://datadriven.io/problems/the_timezone_trap)
+[Python · Medium · on DataDriven](https://datadriven.io/problems/midnight_somewhere_else)
 
 ## How it went
 
