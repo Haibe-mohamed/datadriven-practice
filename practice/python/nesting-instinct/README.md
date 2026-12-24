@@ -1,8 +1,8 @@
-# The Deep Unpacker
+# Nesting Instinct
 
-*Boxes inside boxes. Eventually you reach the bottom.*
+*Item 3 is another list*
 
-[Python · Easy · on DataDriven](https://datadriven.io/problems/the_deep_unpacker)
+[Python · Easy · on DataDriven](https://datadriven.io/problems/nesting_instinct)
 
 ## How it went
 
