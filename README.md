@@ -32,7 +32,7 @@ Scored work from [DataDriven](https://datadriven.io/u/cpt-voidrunner), committed
 | [Beyond the Podium](./practice/python/beyond-the-podium) | Python | Medium | 2026-12-09 |
 | [Absent Without Leave](./practice/python/absent-without-leave) | Python | Hard | 2026-12-09 |
 | [Signs of Trouble](./practice/python/signs-of-trouble) | Python | Hard | 2026-12-08 |
-| [The Weight of the Book](./practice/python/the-weight-of-the-book) | Python | Easy | 2026-12-08 |
+| [The Heaviest Basket](./practice/python/the-heaviest-basket) | Python | Easy | 2026-12-08 |
 | [Bigger Than Me](./practice/python/bigger-than-me) | Python | Hard | 2026-12-07 |
 | [The Last Few](./practice/python/the-last-few) | Python | Easy | 2026-12-07 |
 | [The Spin Doctor](./practice/python/the-spin-doctor) | Python | Hard | 2026-12-06 |
