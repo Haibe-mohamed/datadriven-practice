@@ -20,7 +20,7 @@ Scored work from [DataDriven](https://datadriven.io/u/cpt-voidrunner), committed
 | [Getting Even](./practice/python/getting-even) | Python | Easy | 2026-12-16 |
 | [The Waiting Game](./practice/python/the-waiting-game) | Python | Easy | 2026-12-16 |
 | [Nesting Instinct](./practice/python/nesting-instinct) | Python | Easy | 2026-12-15 |
-| [The Mirror Test](./practice/python/the-mirror-test) | Python | Medium | 2026-12-13 |
+| [There and Back](./practice/python/there-and-back) | Python | Medium | 2026-12-13 |
 | [One Last Look](./practice/sql/one-last-look) | SQL | Easy | 2026-12-13 |
 | [Look But Don't Touch](./practice/sql/look-but-don-t-touch) | SQL | Easy | 2026-12-13 |
 | [The Mirror Words](./practice/python/the-mirror-words) | Python | Medium | 2026-12-11 |
