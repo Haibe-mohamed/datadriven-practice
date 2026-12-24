@@ -12,7 +12,7 @@ Scored work from [DataDriven](https://datadriven.io/u/cpt-voidrunner), committed
 | [Bragging Rights](./practice/python/bragging-rights) | Python | Easy | 2026-12-22 |
 | [Small Ones First](./practice/python/small-ones-first) | Python | Medium | 2026-12-22 |
 | [The Level Inspector](./practice/python/the-level-inspector) | Python | Hard | 2026-12-22 |
-| [The Merge](./practice/python/the-merge) | Python | Easy | 2026-12-22 |
+| [Split Payments](./practice/python/split-payments) | Python | Easy | 2026-12-22 |
 | [In Plain View](./practice/sql/in-plain-view) | SQL | Easy | 2026-12-22 |
 | [Runt of the Pile](./practice/python/runt-of-the-pile) | Python | Medium | 2026-12-21 |
 | [Before the Echo](./practice/python/before-the-echo) | Python | Hard | 2026-12-21 |
