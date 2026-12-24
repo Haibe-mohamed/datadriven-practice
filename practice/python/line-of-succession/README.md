@@ -1,8 +1,8 @@
-# The Level Inspector
+# Line of Succession
 
-*Each floor of the tower tells a different story.*
+*2 servers want this one dead*
 
-[Python · Hard · on DataDriven](https://datadriven.io/problems/the_level_inspector)
+[Python · Hard · on DataDriven](https://datadriven.io/problems/line_of_succession)
 
 ## How it went
 
