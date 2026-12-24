@@ -39,7 +39,7 @@ Scored work from [DataDriven](https://datadriven.io/u/cpt-voidrunner), committed
 | [Half the Work](./practice/python/half-the-work) | Python | Easy | 2026-12-06 |
 | [After You](./practice/python/after-you) | Python | Hard | 2026-12-06 |
 | [The Shape They All Share](./practice/python/the-shape-they-all-share) | Python | Hard | 2026-12-06 |
-| [Shortest Unique Metric Tag](./practice/python/shortest-unique-metric-tag) | Python | Hard | 2026-12-06 |
+| [Short for Something](./practice/python/short-for-something) | Python | Hard | 2026-12-06 |
 | [Where They Part](./practice/python/where-they-part) | Python | Medium | 2026-12-06 |
 | [Midnight Somewhere Else](./practice/python/midnight-somewhere-else) | Python | Medium | 2026-12-06 |
 | [Pass It On](./practice/python/pass-it-on) | Python | Hard | 2026-12-06 |
