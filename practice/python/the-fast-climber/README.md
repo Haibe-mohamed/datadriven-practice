@@ -1,6 +1,6 @@
 # The Fast Climber
 
-*Some routes up the mountain are faster than others.*
+*The billionth floor has no elevator*
 
 [Python · Hard · on DataDriven](https://datadriven.io/problems/the_fast_climber)
 
