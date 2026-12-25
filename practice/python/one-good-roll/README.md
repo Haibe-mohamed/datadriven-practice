@@ -1,6 +1,6 @@
 # One Good Roll
 
-*Five dice face 13 judges*
+*5 dice face 13 judges*
 
 [Python · Medium · on DataDriven](https://datadriven.io/problems/one_good_roll)
 
