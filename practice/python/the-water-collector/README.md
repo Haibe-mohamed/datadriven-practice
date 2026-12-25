@@ -1,6 +1,6 @@
 # The Water Collector
 
-*Two walls, one sky, and a very important question.*
+*The short wall decides who drinks*
 
 [Python · Medium · on DataDriven](https://datadriven.io/problems/the_water_collector)
 
