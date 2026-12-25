@@ -1,6 +1,6 @@
 # The Quiet Drift
 
-*Two versions of the same truth.*
+*Both copies can't be right*
 
 [Python · Hard · on DataDriven](https://datadriven.io/problems/the_quiet_drift)
 
