@@ -1,6 +1,6 @@
 # Moving Day
 
-*Old schema in, new schema out.*
+*Whatever won't budge gets left alone*
 
 [Python · Hard · on DataDriven](https://datadriven.io/problems/moving_day)
 
