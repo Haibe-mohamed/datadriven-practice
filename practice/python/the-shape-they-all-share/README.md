@@ -1,6 +1,6 @@
 # The Shape They All Share
 
-*A pile of exports, no 2 quite alike. Keep only what every record agrees on.*
+*Anything unique is gone by morning*
 
 [Python · Hard · on DataDriven](https://datadriven.io/problems/the_shape_they_all_share)
 
