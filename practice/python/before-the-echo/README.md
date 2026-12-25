@@ -1,6 +1,6 @@
 # Before the Echo
 
-*Every session wanders until it circles back. Measure the longest stretch that never did.*
+*Sooner or later they click back*
 
 [Python · Hard · on DataDriven](https://datadriven.io/problems/before_the_echo)
 
