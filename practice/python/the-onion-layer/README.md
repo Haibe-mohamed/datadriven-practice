@@ -1,6 +1,6 @@
 # The Onion Layer
 
-*Peel from the outside in - one ring at a time.*
+*Only right turns reach the middle*
 
 [Python · Hard · on DataDriven](https://datadriven.io/problems/the_onion_layer)
 
