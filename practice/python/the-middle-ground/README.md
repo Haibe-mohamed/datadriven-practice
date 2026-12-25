@@ -1,6 +1,6 @@
 # The Middle Ground
 
-*The middle value keeps moving.*
+*Every clock blames the other clocks*
 
 [Python · Hard · on DataDriven](https://datadriven.io/problems/the_middle_ground)
 
