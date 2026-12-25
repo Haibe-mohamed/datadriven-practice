@@ -1,6 +1,6 @@
 # The Wide View
 
-*Long format is easy. Wide format is useful.*
+*Nobody reads a report this tall*
 
 [Python · Medium · on DataDriven](https://datadriven.io/problems/the_wide_view)
 
