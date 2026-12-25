@@ -1,6 +1,6 @@
 # The Spin Doctor
 
-*90 degrees, but which way?*
+*Every patient leaves facing left*
 
 [Python · Hard · on DataDriven](https://datadriven.io/problems/the_spin_doctor)
 
