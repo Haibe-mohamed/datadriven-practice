@@ -8,6 +8,7 @@ Scored work from [DataDriven](https://datadriven.io/u/cpt-voidrunner), committed
 
 | Problem | Domain | Difficulty | Solved |
 |---|---|---|---|
+| [Last Key Standing](./practice/sql/last-key-standing) | SQL | Easy | 2026-12-27 |
 | [The Longest Wait](./practice/sql/the-longest-wait) | SQL | Easy | 2026-12-27 |
 | [Pods in Distress](./practice/sql/pods-in-distress) | SQL | Easy | 2026-12-27 |
 | [Hours of Excess](./practice/python/hours-of-excess) | Python | Easy | 2026-12-23 |
