@@ -8,6 +8,7 @@ Scored work from [DataDriven](https://datadriven.io/u/cpt-voidrunner), committed
 
 | Problem | Domain | Difficulty | Solved |
 |---|---|---|---|
+| [Pods in Distress](./practice/sql/pods-in-distress) | SQL | Easy | 2026-12-27 |
 | [Hours of Excess](./practice/python/hours-of-excess) | Python | Easy | 2026-12-23 |
 | [Bragging Rights](./practice/python/bragging-rights) | Python | Easy | 2026-12-22 |
 | [Small Ones First](./practice/python/small-ones-first) | Python | Medium | 2026-12-22 |
