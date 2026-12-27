@@ -8,6 +8,7 @@ Scored work from [DataDriven](https://datadriven.io/u/cpt-voidrunner), committed
 
 | Problem | Domain | Difficulty | Solved |
 |---|---|---|---|
+| [Out of Order](./practice/python/out-of-order) | Python | Hard | 2026-12-27 |
 | [Not How I Left It](./practice/python/not-how-i-left-it) | Python | Easy | 2026-12-27 |
 | [Last Key Standing](./practice/sql/last-key-standing) | SQL | Easy | 2026-12-27 |
 | [The Longest Wait](./practice/sql/the-longest-wait) | SQL | Easy | 2026-12-27 |
