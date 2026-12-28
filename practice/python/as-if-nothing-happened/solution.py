@@ -52,3 +52,9 @@ def bank_account_simulator(initial_balance, ops):
 
   except ValueError:
     return "ValueError"
+  
+  
+initial_balance = 60
+ops = [["undo"],["deposit",40],["withdraw",25],
+  ["undo"],["undo"],["undo"],
+  ["withdraw",60],["deposit",15]]
