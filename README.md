@@ -8,6 +8,7 @@ Scored work from [DataDriven](https://datadriven.io/u/cpt-voidrunner), committed
 
 | Problem | Domain | Difficulty | Solved |
 |---|---|---|---|
+| [Closing Bell](./practice/python/closing-bell) | Python | Easy | 2026-12-28 |
 | [As If Nothing Happened](./practice/python/as-if-nothing-happened) | Python | Medium | 2026-12-27 |
 | [Out of Order](./practice/python/out-of-order) | Python | Hard | 2026-12-27 |
 | [Not How I Left It](./practice/python/not-how-i-left-it) | Python | Easy | 2026-12-27 |
