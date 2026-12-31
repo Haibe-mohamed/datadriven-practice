@@ -8,6 +8,7 @@ Scored work from [DataDriven](https://datadriven.io/u/cpt-voidrunner), committed
 
 | Problem | Domain | Difficulty | Solved |
 |---|---|---|---|
+| [The Same Aisle](./practice/sql/the-same-aisle) | SQL | Easy | 2026-12-31 |
 | [A Cut Above](./practice/sql/a-cut-above) | SQL | Easy | 2026-12-31 |
 | [The Traffic Director](./practice/python/the-traffic-director) | Python | Easy | 2026-12-28 |
 | [Mixed Company](./practice/python/mixed-company) | Python | Easy | 2026-12-28 |
