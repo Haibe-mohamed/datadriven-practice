@@ -8,6 +8,7 @@ Scored work from [DataDriven](https://datadriven.io/u/cpt-voidrunner), committed
 
 | Problem | Domain | Difficulty | Solved |
 |---|---|---|---|
+| [A Cut Above](./practice/sql/a-cut-above) | SQL | Easy | 2026-12-31 |
 | [The Traffic Director](./practice/python/the-traffic-director) | Python | Easy | 2026-12-28 |
 | [Mixed Company](./practice/python/mixed-company) | Python | Easy | 2026-12-28 |
 | [Closing Bell](./practice/python/closing-bell) | Python | Easy | 2026-12-28 |
