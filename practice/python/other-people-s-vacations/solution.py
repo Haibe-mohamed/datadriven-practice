@@ -14,7 +14,9 @@ def group_trips_by_destination(trips):
 
   return totals
 
-trips = [{"destination":"Lisbon","duration_days":4},
-  {"destination":"Tokyo","duration_days":9},
-  {"destination":"Lisbon","duration_days":3}]
+trips = [{"destination":"Rome","duration_days":6},
+  {"destination":"Oslo","duration_days":0},
+  {"destination":"Rome","duration_days":2},
+  {"destination":"Nairobi","duration_days":10}
+]
 print(group_trips_by_destination(trips))
