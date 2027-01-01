@@ -8,6 +8,7 @@ Scored work from [DataDriven](https://datadriven.io/u/cpt-voidrunner), committed
 
 | Problem | Domain | Difficulty | Solved |
 |---|---|---|---|
+| [Other People's Vacations](./practice/python/other-people-s-vacations) | Python | Easy | 2027-01-01 |
 | [Where the Lines Break](./practice/python/where-the-lines-break) | Python | Easy | 2027-01-01 |
 | [The Learning Years](./practice/sql/the-learning-years) | SQL | Easy | 2027-01-01 |
 | [The Slow Hours](./practice/sql/the-slow-hours) | SQL | Easy | 2027-01-01 |
